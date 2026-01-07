@@ -1,0 +1,8 @@
+{
+  "name": "GeoTech Field Manager",
+  "description": "A robust, offline-first geotechnical field data collection and lab management application.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
